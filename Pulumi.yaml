@@ -1,0 +1,11 @@
+name: cdk-converted
+description: CDK to Pulumi migration - EC2 Dev environment
+runtime:
+  name: python
+  options:
+    toolchain: pip
+    virtualenv: venv
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: aws-python
