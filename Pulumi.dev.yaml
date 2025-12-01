@@ -1,0 +1,5 @@
+config:
+  aws:region: us-west-2
+  cdk-converted:owner: mark-neo
+environment:
+  - aws-oidc/aws-dev
