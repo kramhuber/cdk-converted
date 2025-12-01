@@ -1,0 +1,11 @@
+name: cdk-converted
+description: Pulumi program converted from CloudFormation EC2-Dev stack
+runtime:
+  name: python
+  options:
+    toolchain: pip
+    virtualenv: venv
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: aws-python
